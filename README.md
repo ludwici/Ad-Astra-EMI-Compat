@@ -1,46 +1,17 @@
-# Ad Astra: EMI Compat
+<h1>Ad Astra: EMI Compat</h1>
 
-[Download on CurseForge](https://www.curseforge.com/minecraft/mc-mods/ad-astra-emi-compat)
+<p>Adds native <strong>EMI recipe support</strong> for <strong>Ad Astra</strong> on Minecraft 1.21.1</p>
 
-Adds native **EMI recipe support** for **Ad Astra** on Minecraft 1.21.1.
+<p><strong>Supported machines:</strong></p>
 
-Supported machines: NASA Workbench (rocket crafting), Compressor, Etrionic Blast Furnace, Cryo Freezer, Oxygen Loader, and Fuel Refinery. View machine recipes in EMI, including ingredients, fluid inputs and outputs, processing times, and energy requirements.
+<ul><li>NASA Workbench (rocket crafting)</li><li>Compressor</li><li>Etrionic Blast Furnace</li><li>Cryo Freezer</li><li>Oxygen Loader</li><li>Fuel Refinery</li></ul>
 
-**Requirements:** Ad Astra and EMI. This is a client-side mod and does not need to be installed on a server.
+<p>View machine recipes directly in EMI, including ingredients, fluid inputs and outputs, processing times, and energy requirements.</p>
 
-A client-side NeoForge mod providing native [EMI](https://modrinth.com/mod/emi) recipe support for [Ad Astra](https://modrinth.com/mod/ad-astra) on **Minecraft 1.21.1**.
+<p><strong>Requirements:</strong> Ad Astra, EMI.</p>
 
-## Supported recipes
+<p>This is a client-side mod and does not need to be installed on the server.</p>
 
-- NASA Workbench (rocket crafting, including all 14 ingredient slots)
-- Compressor (compressing)
-- Etrionic Blast Furnace (alloying)
-- Cryo Freezer (cryo freezing, including fluid outputs)
-- Oxygen Loader (oxygen loading, including fluid inputs/outputs)
-- Fuel Refinery (refining, including fluid inputs/outputs)
+<p>Check my other mods:</p>
 
-Recipes are taken from the active world's recipe manager, including recipes added or replaced by datapacks. Each category is linked to its machine as a workstation. Processing recipes display cooking time and energy requirements.
-
-## Requirements
-
-- Minecraft 1.21.1 / NeoForge 21.1.28 or newer compatible 21.1.x
-- Ad Astra 1.16.26 or newer compatible 1.21.1 release
-- EMI 1.1.24 or newer compatible 1.21.1 release
-
-Install this mod on the **client** alongside Ad Astra and EMI. It is not required by the server.
-
-## Build
-
-Use Java 21:
-
-```shell
-./gradlew build
-```
-
-The jar will be in `build/libs`. GitHub Actions also runs this build on pushes and pull requests.
-
-## Licensing and attribution
-
-This project is licensed under the **MIT License** (see [LICENSE](LICENSE)). The NASA Workbench slot arrangement was adapted from [ImEden6/emi-compat](https://github.com/ImEden6/emi-compat), also MIT licensed. The MIT attribution for that project and the NeoForge MDK template are retained in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) and `TEMPLATE_LICENSE.txt`.
-
-Ad Astra itself is a separate project with its own license; no Ad Astra source code or textures are redistributed here.
+<p><a href="https://www.curseforge.com/minecraft/mc-mods/carpet-variants"><img src="https://i.imgur.com/G1XpmL4.png" alt="carpet-variants"></a> <a href="https://www.curseforge.com/minecraft/mc-mods/copper-deco"><img src="https://i.postimg.cc/8c2kJqYK/copperdeco125.png" alt="copper-deco"></a> <a href="https://www.curseforge.com/minecraft/mc-mods/mob-loot-variants"><img src="https://i.imgur.com/n1X16BM.png" alt="mob-loot-variants"></a> <a href="https://www.curseforge.com/minecraft/mc-mods/better-block-sounds-fork"><img src="https://i.imgur.com/epM9STT.png" alt="better-block-sounds-fork"></a> <a href="https://www.curseforge.com/minecraft/mc-mods/slime-overhaul"><img src="https://i.postimg.cc/7LPXcWkr/so-logo-mini.png" alt="slime-overhaul"></a> <a href="https://www.curseforge.com/minecraft/mc-mods/polyglot"><img src="https://i.postimg.cc/d3RCh0RZ/polyglot-mini.jpg" alt="polyglot"></a> <a href="https://www.curseforge.com/hytale/mods/weapon-mastery"><img src="https://i.postimg.cc/C1fM4HHC/WM125.jpg" alt="weapon-mastery"></a> <a href="https://www.curseforge.com/minecraft/mc-mods/big-water"><img src="https://i.postimg.cc/NMB0gG5S/icon.png" alt="bigwater"></a> <a href="https://www.curseforge.com/minecraft/mc-mods/tooltipfix-modern"><img src="https://i.postimg.cc/6qSwj7h9/637375641204961499.jpg" alt="tooltipfixmodern"></a> <a href="https://www.curseforge.com/minecraft/mc-mods/geotagged-screenshots-modern"><img src="https://i.postimg.cc/Hk1LqTBC/638380104633127064-125.png" alt="geotagged-screenshots-modern"></a> <a href="https://www.curseforge.com/minecraft/mc-mods/ad-astra-emi-compat"><img src="https://i.postimg.cc/RFhC7hVf/Ad-Astra-EMI-Compat-logo-125.png" alt="ad-astra-emi-compat"></a> <a href="https://www.curseforge.com/minecraft/mc-mods/cobblemon-raid-den-icons"><img src="https://i.postimg.cc/fywpGqft/cri.png" alt="cobblemon-raid-den-icons"></a> <a href="https://www.curseforge.com/minecraft/mc-mods/cobblemon-pokedex-network"><img src="https://i.postimg.cc/pLhfzVGZ/cpn.png" alt="cobblemon-pokedex-network"></a> <a href="https://www.curseforge.com/minecraft/mc-mods/cobblemon-streamer-mode"><img src="https://i.postimg.cc/8zX55R0Q/csm.png" alt="cobblemon-streamer-mode"></a></p>
