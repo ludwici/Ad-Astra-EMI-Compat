@@ -1,5 +1,13 @@
 # Ad Astra: EMI Compat
 
+[Download on CurseForge](https://www.curseforge.com/minecraft/mc-mods/ad-astra-emi-compat)
+
+Adds native **EMI recipe support** for **Ad Astra** on Minecraft 1.21.1.
+
+Supported machines: NASA Workbench (rocket crafting), Compressor, Etrionic Blast Furnace, Cryo Freezer, Oxygen Loader, and Fuel Refinery. View machine recipes in EMI, including ingredients, fluid inputs and outputs, processing times, and energy requirements.
+
+**Requirements:** Ad Astra and EMI. This is a client-side mod and does not need to be installed on a server.
+
 A client-side NeoForge mod providing native [EMI](https://modrinth.com/mod/emi) recipe support for [Ad Astra](https://modrinth.com/mod/ad-astra) on **Minecraft 1.21.1**.
 
 ## Supported recipes
